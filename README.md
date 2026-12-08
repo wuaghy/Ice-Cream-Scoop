@@ -11,11 +11,6 @@ Tool nghiên cứu web và metadata học thuật, hỗ trợ crawl từ URL ho�
 
 ---
 
-## Nguyên tắc đưa tài liệu lên GitHub
-
-- Chỉ theo dõi mã nguồn của tool, launcher, dependency và tài liệu hướng dẫn/đặc tả.
-- Không commit dữ liệu đã chạy, báo cáo sinh ra, `.env`, key/token, cookie hoặc môi trường ảo.
-- `.gitignore` sử dụng danh sách file được phép theo dõi để tránh thêm nhầm file local khi dùng `git add .`.
 
 ## Mã nguồn
 
