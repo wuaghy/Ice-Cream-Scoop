@@ -6,14 +6,11 @@ Repository GitHub chỉ chứa tài liệu. Muốn chạy tool, dùng bản mã 
 ## Cài đặt
 
 ```powershell
-cd C:\2.Work\Tools\laya
 python -m venv .venv
 .venv\Scripts\python.exe -m pip install -r requirements.txt
 .venv\Scripts\python.exe -m playwright install chromium
 ```
 
-Không đưa `.env`, `.venv`, API key, token, cookie, dữ liệu crawl hoặc báo cáo
-sinh ra vào GitHub.
 
 ## Chạy research job
 
