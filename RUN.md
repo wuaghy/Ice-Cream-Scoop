@@ -1,9 +1,17 @@
 # Hướng dẫn chạy local
 
-Repository GitHub chỉ chứa tài liệu. Muốn chạy tool, dùng bản mã nguồn local
-đã được cài đặt trong thư mục dự án của máy.
+Repository GitHub chứa mã nguồn và tài liệu. Dữ liệu và báo cáo được tạo local
+khi chạy tool, không nằm trong repository.
 
 ## Cài đặt
+
+Sử dụng Python 3.12. Nếu đã có bản mã nguồn local, chạy các lệnh cài đặt trong
+thư mục đó. Với máy mới, clone trước:
+
+```powershell
+git clone https://github.com/wuaghy/Ice-Cream-Scoop.git
+cd Ice-Cream-Scoop
+```
 
 ```powershell
 python -m venv .venv
@@ -11,6 +19,7 @@ python -m venv .venv
 .venv\Scripts\python.exe -m playwright install chromium
 ```
 
+Không commit `.env`, key/token, cookie, `.venv`, dữ liệu crawl hoặc báo cáo sinh ra.
 
 ## Chạy research job
 

@@ -1,0 +1,33 @@
+# Track only the application and its documentation. Everything else stays local.
+*
+!/.gitignore
+!/LICENSE
+!/README.md
+!/RUN.md
+!/.env.example
+!/requirements.txt
+!/main.py
+!/research_cli.py
+!/run.bat
+!/src/
+!/src/*.py
+!/research_tool/
+!/research_tool/*.py
+!/docs/
+/docs/*
+!/docs/specs/
+/docs/specs/*
+!/docs/specs/web-crawl-bot.md
+
+# Secrets and generated files remain ignored even inside allowed directories.
+.env
+.env.*
+!/.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*credentials*
+*secrets*
+__pycache__/
+*.py[cod]

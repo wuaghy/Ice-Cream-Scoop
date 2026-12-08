@@ -1,0 +1,11 @@
+# Core Web Scraping Engine
+crawlee[playwright]>=1.11.0
+playwright>=1.49.0
+
+# System 1 Decision Model (Laya)
+laya>=0.4.21
+
+# Utilities & Configuration
+python-dotenv>=1.0.0
+pydantic>=2.0.0
+rich>=13.0.0
